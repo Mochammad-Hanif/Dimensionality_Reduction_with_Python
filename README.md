@@ -1,2 +1,3 @@
-# Dimensionality_Reduction_with_Python
-Dimensionality Reduction (PCA &amp; t-SNE)
+Anggota Kelompok:
+* W.Adhika Aditama (24523064)
+* Mochammad Hanif (24523034)
